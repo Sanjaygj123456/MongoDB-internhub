@@ -1,0 +1,19 @@
+{
+  "name": "internhub-service",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js",
+    "test": "echo 'add test runner'"
+  },
+  "dependencies": {
+    "@monorepo/config": "1.0.0",
+    "@monorepo/errors": "1.0.0",
+    "@monorepo/logger": "1.0.0",
+    "@monorepo/middlewares": "1.0.0",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "mongoose": "^7.8.7"
+  }
+}
